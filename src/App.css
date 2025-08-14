@@ -2,37 +2,333 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  background-color: #f7f7f7;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
+/* ------------Navbar CSS-------------- */
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.navbar {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.navbar h3 {
+  color: black;
+  font-size: 20px
+}
+
+.logo {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+
+.symbol {
+  font-size: 18px;
+  width: 20px;
+  height: 18px;
+  border: 2px solid black;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  border-radius: 15px 58% 58% 15px;
+  margin-right: 10px;
+  border-right: 7px solid black;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar li {
+  cursor: pointer;
+  font-weight: 500;
+  border: 1px solid rgb(0, 0, 0, 0.3);
+  padding: 6px 12px;
+  border-radius: 15px;
+  background-color: white;
+}
+
+
+/* ------------Hero Content CSS-------------- */
+
+.container {
+  padding: 0 40px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  border-radius: 35px;
+  background-image: url('./assets/HERO.jpg');
+  background-size: cover;
+  background-position: cover;
+}
+
+.hero .content {
+  position: absolute;
+  top: 50px;
+  line-height: 1;
+  text-align: left;
+  margin: 30px;
+
+}
+
+.content .span1 {
+  border: 1px solid black;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+.hero .content h1 {
+  font-size: 45px;
+}
+
+.hero .content span {
+  font-size: 20px;
+}
+
+
+/* ------------Gallery Content CSS-------------- */
+
+.gallery {
+  margin-top: 30px;
+  display: flex;
+  padding-bottom: 50px;
+}
+
+.slide {
+  position: relative;
+  height: 450px;
+  border-radius: 35px;
+}
+
+.slide1 {
+  margin-right: 25px;
+  width: 25%;
+  background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)),
+    url('./assets/slide1.jpg') center/cover no-repeat;
+}
+
+.slide2 {
+  margin-right: 25px;
+  width: 35%;
+  background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)),
+    url('./assets/slide2.jpg') center/cover no-repeat;
+}
+
+.slide3 {
+  width: 40%;
+  background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)),
+    url('./assets/slide3.jpg') center/cover no-repeat;
+}
+
+.button {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px;
+  align-items: center;
+}
+
+.video-btn {
+  cursor: pointer;
+  color: rgb(37, 37, 55);
+  font-weight: 600;
+  background-color: white;
+  padding: 8px 10px;
+  width: 85px;
+  border-radius: 20px;
+}
+
+.arw-btn {
+  cursor: pointer;
+  background-color: white;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  padding: 15px;
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.slide1 h2 {
+  position: absolute;
+  bottom: 0;
+  margin: 30px;
+  color: rgb(198, 198, 198);
+  text-align: start;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.slide2 h2 {
+  position: absolute;
+  bottom: 0;
+  margin: 30px;
+  color: rgb(255, 255, 255);
+  text-align: start;
+}
+
+.slide3 h2 {
+  margin: 30px;
+  color: rgb(255, 255, 255);
+  text-align: start;
+}
+
+.search-bar {
+  width: 110%;
+  margin: 30px;
+  align-items: center;
+  display: flex;
+  height: 35px;
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 30px;
+}
+
+.search-bar input {
+  font-size: 16px;
+  border: none;
+  background-color: transparent;
+  outline: none;
+  width: 75%;
+  height: 10px;
+  padding: 25px;
+}
+
+.search-bar input::placeholder {
+  color: rgb(58, 58, 58);
+}
+
+.search-bar button {
+  cursor: pointer;
+  width: 25%;
+  padding: 12px;
+  outline: none;
+  border: none;
+  background-color: white;
+  border-radius: 25px;
+  color: rgb(50, 50, 80);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.bottom-content {
+  position: absolute;
+  bottom: 0;
+}
+
+/* ------------Gallery Content CSS-------------- */
+
+/* .ribbon-container {
+  background-color: #f97b5b; 
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.ribbon-container svg {
+  width: 100%;
+  height: 150px;
+  display: block;
+} */
+
+.main-float{
+  background-color: white;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+
+.ribbon-container {
+  position: relative;
+  border-top-left-radius: 80px;
+  border-top-right-radius: 80px;
+  background: #fff;
+  padding: 40px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+
+.ribbon-svg {
+  width: 100%;
+  height: auto;
+}
+
+.ribbon-background {
+  fill: #fcb69f;
+}
+
+.ribbon-text {
+  fill: #1a0202;
+  font-size: 22px;
+  font-family: sans-serif;
+  font-weight: 500;
+}
+
+.floating-img {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  animation: float 4s ease-in-out infinite;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
   }
-  to {
-    transform: rotate(360deg);
+  50% {
+    transform: translateY(-12px);
   }
+}
+
+/* Individual positions */
+.floating-pos-1 { left: 10%;  top: 25%; }
+.floating-pos-2 { left: 20%; top: 70%; }
+.floating-pos-3 { left: 30%; top: 10%; }
+.floating-pos-4 { left: 50%; top: 6%; }
+.floating-pos-5 { left: 65%; top: 25%; }
+.floating-pos-6 { left: 80%; top: 60%; }
+.floating-pos-7 { left: 85%; top: 10%; }
+
+/* ---------Hover Effect----------- */
+
+.floating-img:hover{
+  box-shadow: 
+    0 0 0 8px #cdb8f3,
+    0 0 0 16px #fbe2ff,
+    0 0 0 26px #fdf5ff;
+    transition: all 0.3s ease
+}
+
+.testi{
+  transform: translateY(150px);
+  line-height: 1;
+}
+
+.btn-testi{
+  cursor: pointer;
+  color: rgb(37, 37, 55);
+  font-weight: 600;
+  background-color: white;
+  padding: 13px;
+  width: 130px;
+  border-radius: 25px;
+  border: 1px solid black;
+}
+
+.testi-head{
+  font-size: 40px;
 }
